@@ -16,7 +16,7 @@
 
 ## 🔥 News
 
-- *2026.11*: ReBrain is accepted by **KDD 2027**.
+- *2026.11*: ReBrain is accepted by **KDD 2027**
 
 ## 💡 Overview
 
